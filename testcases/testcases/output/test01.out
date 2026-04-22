@@ -1,0 +1,4 @@
+Token: IF         [line 1]
+Token: NUMBER     (value: 123) [line 1]
+Token: PRINT      [line 1]
+Token: IDENT      (name: x) [line 1]

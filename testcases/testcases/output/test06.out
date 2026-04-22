@@ -1,0 +1,2 @@
+Error: Invalid token '123' at line 1
+Token: IDENT      (name: abc) [line 1]

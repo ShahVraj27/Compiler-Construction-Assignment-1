@@ -1,0 +1,13 @@
+Token: IDENT      (name: x) [line 1]
+Token: ASSIGN     [line 1]
+Error: Invalid token '42' at line 1
+Token: IDENT      (name: abc) [line 1]
+Token: PLUS       [line 1]
+Token: NUMBER     (value: 10) [line 1]
+Token: SEMICOLON  [line 1]
+Token: IDENT      (name: y) [line 2]
+Token: ASSIGN     [line 2]
+Token: NUMBER     (value: 100) [line 2]
+Token: MINUS      [line 2]
+Token: IDENT      (name: z33) [line 2]
+Token: SEMICOLON  [line 2]

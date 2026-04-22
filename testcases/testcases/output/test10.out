@@ -1,0 +1,8 @@
+Token: IF         [line 1]
+Token: IDENT      (name: x) [line 1]
+Token: EQ         [line 1]
+Token: NUMBER     (value: 10) [line 1]
+Token: PRINT      [line 1]
+Error: Invalid token 'result' at line 1
+Token: LBRACE     [line 1]
+Token: RBRACE     [line 2]

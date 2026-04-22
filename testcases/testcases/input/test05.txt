@@ -1,0 +1,9 @@
+if(x == 10 ){
+print y ;
+}
+while(z < 100 ){
+z = z + 1 ;
+}
+else{
+print done ;
+}

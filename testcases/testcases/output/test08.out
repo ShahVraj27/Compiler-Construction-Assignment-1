@@ -1,0 +1,4 @@
+Error: Invalid token '456' at line 1
+Token: IDENT      (name: _test) [line 1]
+Error: Invalid token 'abc' at line 2
+Token: SEMICOLON  [line 2]

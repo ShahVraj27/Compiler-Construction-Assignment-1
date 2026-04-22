@@ -1,0 +1,10 @@
+Token: IF         [line 1]
+Token: NUMBER     (value: 123) [line 1]
+Token: PRINT      [line 1]
+Token: IDENT      (name: x) [line 1]
+Error: Invalid token '789' at line 2
+Token: IDENT      (name: xyz) [line 2]
+Token: WHILE      [line 3]
+Token: NUMBER     (value: 456) [line 3]
+Token: PRINT      [line 3]
+Token: IDENT      (name: y) [line 3]

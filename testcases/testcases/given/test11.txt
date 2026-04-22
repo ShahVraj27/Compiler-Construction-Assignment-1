@@ -1,0 +1,15 @@
+if a == b {
+    while c != d {
+        if e < f print x ;
+        if g > h print y ;
+        if i <= j print z ;
+        if k >= m print w ;
+        n = n + 1 ;
+        p = p - 1 ;
+        q = q * 2 ;
+        r = r / 2 ;
+    }
+}
+else{
+    print end ;
+}
